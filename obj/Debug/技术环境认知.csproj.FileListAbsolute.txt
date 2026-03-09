@@ -1,0 +1,66 @@
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\Demo.exe.config
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\Demo.exe
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\Demo.pdb
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Realspace.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Layout.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Chart.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Data.Conversion.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Data.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Data.CloudLicense.dll.config
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Mapping.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.UI.Controls.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Realspace.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Layout.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Chart.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Data.Conversion.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\ja-JP\SuperMap.Data.resources.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\zh-CN\SuperMap.Data.resources.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\ja-JP\SuperMap.UI.Controls.resources.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\zh-CN\SuperMap.UI.Controls.resources.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.AssemblyReference.cache
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.Form1.resources
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.Properties.Resources.resources
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.GenerateResource.cache
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.CoreCompileInputs.cache
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.Up2Date
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.exe
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\实例源码-Working\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.pdb
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\Demo.exe.config
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\Demo.exe
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\Demo.pdb
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Realspace.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Layout.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Chart.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Data.Conversion.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Data.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Data.CloudLicense.dll.config
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Mapping.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.UI.Controls.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Realspace.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Layout.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Chart.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\SuperMap.Data.Conversion.xml
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\ja-JP\SuperMap.Data.resources.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\zh-CN\SuperMap.Data.resources.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\ja-JP\SuperMap.UI.Controls.resources.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\zh-CN\SuperMap.UI.Controls.resources.dll
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.AssemblyReference.cache
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.Form1.resources
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.Properties.Resources.resources
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.GenerateResource.cache
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.CoreCompileInputs.cache
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.Up2Date
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.exe
+D:\115_文件同步\200 理工工作\教学任务_本科\本科课件\正式课件\3 GIS软件设计与开发（新版-Working）\源码 随堂实例\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.pdb
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\Demo.exe.config
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\Demo.exe
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\bin\Debug\Demo.pdb
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.AssemblyReference.cache
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.Form1.resources
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.Properties.Resources.resources
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.GenerateResource.cache
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.CoreCompileInputs.cache
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\技术环境认知.csproj.Up2Date
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.exe
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.pdb
+D:\GIS应用开发\第1章 GIS开发导论与技术环境认知_OK\obj\Debug\Demo.exe.config
